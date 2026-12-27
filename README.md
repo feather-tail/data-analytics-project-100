@@ -1,29 +1,34 @@
 # Дашборд конверсий
 
-
 [![hexlet-check](https://github.com/feather-tail/data-analytics-project-100/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/feather-tail/data-analytics-project-100/actions)
 
-Соберите в Jupyter Notebook данные из API, посчитайте конверсию и постройте графики
+Проект показывает, как меняется конверсия из визита в регистрацию на сайте и в мобильных приложениях в дни с рекламой и без неё.
 
 Учебный проект Хекслета: https://ru.hexlet.io/programs/data-analytics
 
-
 ## Стек
 
-- Разное
+Python, Jupyter Notebook, pandas, requests, Matplotlib, python-dotenv.
 
 ## Установка
-
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
 
 ```bash
 git clone https://github.com/feather-tail/data-analytics-project-100.git
 cd data-analytics-project-100
+python -m pip install -r requirements.txt
 ```
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+В файле `.env` указаны адрес API и даты выгрузки. По умолчанию период охватывает март - август 2023 года.
+
+Запустите ноутбук из корня проекта.
+
+```bash
+jupyter execute charts_project.ipynb
+```
+
+Ноутбук сохранит расчёты в `conversion.json` и `ads.json`, а графики в папку [charts](charts/). Выводы и рекомендации собраны в [презентации](presentation.pdf).
 
 ---
 
